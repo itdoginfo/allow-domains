@@ -333,6 +333,7 @@
 /ip dns static add name=enigma.ua type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=entware.net type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=epg.fox-tv.fun type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
+/ip dns static add name=epg.one type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=epp.genproc.gov.ru type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=eramedia.com.ua type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=esir.gov.spb.ru type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
@@ -596,6 +597,7 @@
 /ip dns static add name=ldplayer.net type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=lenovo-forums.ru type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=lenta.ru type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
+/ip dns static add name=leolabs.space type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=leon.ru type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=leonardo.osnova.io type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=leonid-pasechnik.info type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
@@ -1236,6 +1238,7 @@
 /ip dns static add name=synthema.ru type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=sysadmins.ru type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=szstakhanov.su type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
+/ip dns static add name=szukajwarchiwach.gov.pl type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=tabor.ru type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=tadiphone.dev type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=tanki.su type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
@@ -1421,6 +1424,7 @@
 /ip dns static add name=winline.ru type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=wm-factor.com.ua type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=wm.exchanger.money type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
+/ip dns static add name=wmbcdn.com type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=wmchanger.com type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=wmsc1.webmoney.ru type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=wmsc2.webmoney.ru type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
@@ -1526,6 +1530,7 @@
 /ip dns static add name=yandextaxi.kiev.ua type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=yasispolkom.dnr-online.ru type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=yasispolkom.ru type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
+/ip dns static add name=yastatic.net type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=yataxi.com.ua type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=yauza.info type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=yoobusiness.ru type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
