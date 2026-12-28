@@ -55,6 +55,8 @@
 - YouTube
 - Discord (domains only)
 
+Для sing-box есть вариант **TSPU** (`tspu.srs`). Он собирается из тех же списков, что и Russia inside, за исключением `Categories/geoblock.lst`. Домены из GeoBlock, которые встречаются и в других списках Russia inside, остаются в TSPU.
+
 #### Russia outside
 Списки российских ресурсов, которые доступны только для российских подсетей. Для людей за границей, которым нужен доступ к российским сервисам.
 
@@ -76,6 +78,7 @@
 - [Kvas](https://raw.githubusercontent.com/itdoginfo/allow-domains/main/Russia/inside-kvas.lst)
 - [Mikrotik](https://raw.githubusercontent.com/itdoginfo/allow-domains/refs/heads/main/Russia/inside-mikrotik-fwd.lst)
 - [SRS](https://github.com/itdoginfo/allow-domains/releases/latest/download/russia_inside.srs)
+- [SRS (TSPU)](https://github.com/itdoginfo/allow-domains/releases/latest/download/tspu.srs)
 - [MRS domain](https://github.com/itdoginfo/allow-domains/releases/latest/download/russia_inside_domain.mrs)
 - geosite:russia-inside
 

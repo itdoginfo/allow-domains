@@ -319,6 +319,12 @@ if __name__ == '__main__':
     srs_rule('russia_outside', [{"domain_suffix": russia_outside}])
     srs_rule('ukraine_inside', [{"domain_suffix": ukraine_inside}])
 
+    # Skip the GeoBlock source to keep domains shared with other lists.
+    geoblock_file = Path(rusDomainsInsideCategories) / 'geoblock.lst'
+    tspu_files = [f for f in collect_files(inside_lists) if f != geoblock_file]
+    tspu = sorted(collect_domains(tspu_files))
+    srs_rule('tspu', [{"domain_suffix": tspu}])
+
     # Sing-box categories
     directories = ['Categories', 'Services']
     generate_srs_for_categories(directories)
