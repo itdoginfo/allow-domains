@@ -322,8 +322,10 @@ if __name__ == '__main__':
     # Skip the GeoBlock source to keep domains shared with other lists.
     geoblock_file = Path(rusDomainsInsideCategories) / 'geoblock.lst'
     tspu_files = [f for f in collect_files(inside_lists) if f != geoblock_file]
-    tspu = sorted(collect_domains(tspu_files))
-    srs_rule('tspu', [{"domain_suffix": tspu}])
+    tspu_domains = collect_domains(tspu_files)
+    tspu_domains.update(lines_from_file('Services/telegram.lst'))
+    telegram_subnets = lines_from_file('Subnets/IPv4/telegram.lst')
+    srs_rule('tspu', [{"domain_suffix": sorted(tspu_domains), "ip_cidr": telegram_subnets}])
 
     # Sing-box categories
     directories = ['Categories', 'Services']

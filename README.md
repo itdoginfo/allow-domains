@@ -55,7 +55,7 @@
 - YouTube
 - Discord (domains only)
 
-Для sing-box есть вариант **TSPU** (`tspu.srs`). Он собирается из тех же списков, что и Russia inside, за исключением `Categories/geoblock.lst`. Домены из GeoBlock, которые встречаются и в других списках Russia inside, остаются в TSPU.
+Для sing-box есть вариант **TSPU** (`tspu.srs`). Он собирается из тех же списков, что и Russia inside, за исключением `Categories/geoblock.lst`. Домены из GeoBlock, которые встречаются и в других списках, сохраняются. Дополнительно в TSPU входят те же домены и IPv4-подсети Telegram, что и в `telegram.srs`.
 
 #### Russia outside
 Списки российских ресурсов, которые доступны только для российских подсетей. Для людей за границей, которым нужен доступ к российским сервисам.
